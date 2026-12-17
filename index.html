@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>بوابة مصر عبر الزمن</title>
+</head>
+
+<body data-page="home">
+    <main>
+
+        <!-- القسم التعريفي -->
+        <section class="hero">
+            <div class="hero-text">
+                <span class="badge">أبدع لوطنك 2</span>
+                <h1>بوابة مصر عبر الزمن</h1>
+                <p class="slogan">مصر: هويتي وانتمائي وحلمي للمستقبل</p>
+                <p>رحلة تفاعلية من الأهرامات إلى العاصمة الإدارية: معالم وحضارة ومشاريع قومية في النقل والطاقة، ومعها
+                    مرشد ذكي يجيب عن أسئلتك.</p>
+                <a class="btn gold" href="#stations">استكشف المحطات</a> <a class="btn" href="dreams.html"><i
+                        class="fa-solid fa-feather"></i> حلمي لمصر</a>
+            </div>
+            <div class="gate" aria-hidden="true">
+                <div class="sun"></div>
+                <div class="pylon"></div>
+            </div>
+        </section>
+        <!-- مقارنة بصرية: الأهرامات والعاصمة الإدارية -->
+        <section class="section" id="compare">
+            <h2>من الأهرامات إلى العاصمة الإدارية</h2>
+            <p class="lead">حرّك المنزلق لترى الماضي والحاضر في إطار واحد.</p>
+            <div class="compare glass" id="cmp">
+                <div class="cmp-layer"><img src="images/pyramids.jpg" alt="الأهرامات"></div>
+                <div class="cmp-layer" id="cmpTop"><img src="images/new-capital.jpg" alt="العاصمة الإدارية الجديدة">
+                </div>
+                <div class="cmp-line" id="cmpLine"></div>
+                <span class="cmp-label l">الأهرامات</span><span class="cmp-label r">العاصمة الإدارية</span>
+            </div>
+            <input type="range" id="cmpRange" min="0" max="100" value="50"
+                aria-label="مقارنة الأهرامات بالعاصمة الإدارية الجديدة">
+        </section>
+        <!-- بطاقات المحطات والمشاريع -->
+        <section class="section" id="stations">
+            <h2>المحطات والمشاريع القومية</h2>
+            <p class="lead">صفّ حسب النوع، واضغط على أي بطاقة لعرض تفاصيلها.</p>
+            <div class="filters" id="filters" role="group" aria-label="تصفية"></div>
+            <div class="grid" id="grid"></div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>

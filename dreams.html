@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<title>أحلام مصر</title>
+</head>
+<body data-page="dreams">
+<main>
+
+<section class="section" id="symbols"><h1>مستكشف الرموز المصرية</h1>
+<p class="lead">اضغط على رمز لتعرف معناه.</p><div class="grid" id="symGrid"></div></section>
+<section class="section"><h2>حلمي لمصر</h2>
+<form class="form glass" id="dreamForm">
+ <label for="dName">الاسم</label><input class="field" id="dName" required maxlength="40">
+ <label for="dTrack">المسار</label>
+ <select id="dTrack"><option>البرمجة</option><option>الذكاء الاصطناعي</option><option>الهندسة</option><option>الطب</option><option>التعليم</option><option>الفنون</option></select>
+ <label for="dText">حلمي لمصر</label><textarea class="field" id="dText" rows="4" required maxlength="220"></textarea>
+ <div><button class="btn gold" type="submit"><i class="fa-solid fa-floppy-disk"></i> احفظ حلمي</button>
+ <button class="btn" type="button" id="dDownload"><i class="fa-solid fa-download"></i> نزّل البطاقة PNG</button></div>
+</form></section>
+<section class="section" id="saved"><h2>أحلام محفوظة</h2><div class="grid" id="dreamList"></div></section>
+</main>
+<script src="script.js"></script>
+</body>
+</html> 

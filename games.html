@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<title>ألعاب واختبار</title>
+</head>
+<body data-page="games">
+<main>
+<section class="section"><h1>ألعاب واختبار</h1><p class="lead">تسلَّ وتعلَّم عن مصر، وتحدَّ رقمك القياسي، واجمع أختام جواز سفرك.</p></section>
+<section class="section" id="g-quiz"><h2>اختبار «بوابة مصر عبر الزمن» <span class="best" id="quizBest"></span></h2><p class="lead">عشرة أسئلة، وفي النهاية تكتب اسمك وتحمّل شهادتك.</p>
+ <div class="glass game"><button class="btn gold" id="quizStart" type="button"><i class="fa-solid fa-play"></i> ابدأ</button><div id="quizBox"></div></div></section>
+<section class="section" id="g-guess"><h2>خمّن المعلم من الصورة <span class="best" id="guessBest"></span></h2><p class="lead">الصورة مموّهة وتتضح بعد الإجابة.</p>
+ <div class="glass game"><button class="btn gold" id="guessStart" type="button"><i class="fa-solid fa-play"></i> ابدأ</button><div id="guessBox"></div></div></section>
+<section class="section" id="g-match"><h2>أين يقع؟ <span class="best" id="matchBest"></span></h2><p class="lead">طابق كل معلم أو مشروع بمدينته.</p>
+ <div class="glass game"><button class="btn gold" id="matchStart" type="button"><i class="fa-solid fa-play"></i> ابدأ</button><div id="matchBox"></div></div></section>
+<section class="section" id="g-sym"><h2>اكتشف الرمز <span class="best" id="symBest"></span></h2><p class="lead">خمّن الرمز المصري من معناه.</p>
+ <div class="glass game"><button class="btn gold" id="symStart" type="button"><i class="fa-solid fa-play"></i> ابدأ</button><div id="symBox"></div></div></section>
+<section class="section" id="g-tf"><h2>صح أم خطأ <span class="best" id="tfBest"></span></h2><p class="lead">عشر ثوانٍ لكل سؤال، فكن سريعًا.</p>
+ <div class="glass game"><button class="btn gold" id="tfStart" type="button"><i class="fa-solid fa-play"></i> ابدأ</button><div id="tfBox"></div></div></section>
+<section class="section" id="g-time"><h2>سباق الزمن <span class="best" id="timeBest"></span></h2><p class="lead">رتّب المعالم من الأقدم إلى الأحدث.</p>
+ <div class="glass game"><button class="btn gold" id="timeStart" type="button"><i class="fa-solid fa-play"></i> ابدأ</button><div id="timeBox"></div></div></section>
+<section class="section" id="g-memory"><h2>بطاقات الذاكرة <span class="best" id="memoryBest"></span></h2><p class="lead">اقلب بطاقتين وطابق صورة المعلم مع اسمه بأقل عدد من الحركات.</p>
+ <div class="glass game"><button class="btn gold" id="memoryStart" type="button"><i class="fa-solid fa-play"></i> ابدأ</button><div id="memoryBox"></div></div></section>
+<section class="section" id="passport"><h2>جواز السفر المصري <span class="best" id="passportCount"></span></h2>
+<p class="lead">اضغط على أي معلم (هنا أو في أي صفحة) لتفتح تفاصيله فيُختم في جوازك. اجمع الـ12 لتنال الشارة.</p>
+<div class="badge" id="passportBadge" hidden><i class="fa-solid fa-medal"></i> شارة المستكشف</div>
+<form class="form glass" id="passportForm" hidden>
+ <strong>أكملت الأختام! حمّل جواز سفرك PDF بصور المعالم</strong>
+ <label for="pName">اسمك</label><input class="field" id="pName" required maxlength="40">
+ <label for="pWish">ماذا تتمنى لمصر؟</label><textarea class="field" id="pWish" rows="3" required maxlength="220"></textarea>
+ <button class="btn gold" type="submit"><i class="fa-solid fa-file-pdf"></i> تحميل جواز السفر PDF</button>
+</form>
+<div id="passportGrid"></div>
+<button class="btn" id="passportReset" type="button">مسح الأختام</button></section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
