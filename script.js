@@ -178,7 +178,8 @@ function buildChrome() {
     </nav>
   </header>`);
   document.body.insertAdjacentHTML('beforeend', `
-  <footer class="footer">أبدع لوطنك 2 — مصر: هويتي وانتمائي وحلمي للمستقبل</footer>
+  <footer class="footer">إعداد الطالب: عمر علي جمعة — مدرسة العلم النافع الأهلية (الصف الثاني الإعدادي) | أبدع لوطنك 2 – مصر: هويتي وانتمائي وحلمي للمستقبل
+  </footer>
   <div class="modal" id="modal" aria-hidden="true"><div class="modal-box glass" role="dialog" aria-modal="true" aria-labelledby="mTitle">
     <button class="icon-btn modal-close" id="mClose" type="button" aria-label="إغلاق"><i class="fa-solid fa-xmark"></i></button>
     <div class="modal-img" id="mImg"></div><div class="modal-body"><span class="tag" id="mTag"></span><h3 id="mTitle"></h3><p id="mDesc"></p><ul class="facts" id="mFacts"></ul></div></div></div>
